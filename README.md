@@ -32,15 +32,15 @@ cp db_cbwpumpupdate.sh ~/bin
 cp pumptemp.cgi /usr/lib/cgi-bin
 check /var/www/cgi-bin
 ```
-####setup owner group
+#### setup owner group
 ```
 cd /var/www
 chown -R www-data:www-data cgi-bin
 ```
 
 * March 24, 2016
-Changed RRDDIR data dir to /media/disk/rrd/var/lib/cbw/rrdtemp
-Was here: RRDDIR /home/gunn/var/lib/cbw/rrdtemp
+  * Changed RRDDIR data dir to /media/disk/rrd/var/lib/cbw/rrdtemp
+    * Was here: RRDDIR /home/gunn/var/lib/cbw/rrdtemp
 
 ```
 cd /home/gunn/var/lib/cbw/
