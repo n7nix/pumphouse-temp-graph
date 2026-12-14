@@ -3,22 +3,30 @@
 
 ## Scripts for ControlByWeb devices
 
-#### intall rrdtool
+#### intall rrdtool on Linux
 ```
 apt-get update
 apt-get install rrdtool
 apt-get install librrds-perl
 apt-get install libxml-simple-perl
 ```
+
+#### get scripts from this repo
+
 ```
 cbw_gettemp.sh
-pumphstemp.sh
+xw110_gettemp.sh
+
 db_cbwbuilder.sh
+db_xw110builder.sh
+
 db_cbwpumpudpate.sh
+db_xw110_thupdate.sh
 ```
 
 * create directory RRDDIR /home/gunn/var/lib/cbw/rrdtemp
 * run db_cbwbuilder.sh
+
 * run db_cbwpumpupdate.sh as cron job every 5 min.
     * this calls script cbw_gettemp.sh with argument of temperature sensor number
 
@@ -30,9 +38,10 @@ db_cbwpumpudpate.sh
 ```
 cp db_cbwpumpupdate.sh ~/bin
 cp pumptemp.cgi /usr/lib/cgi-bin
-check /var/www/cgi-bin
 ```
 #### setup owner group
+* check /var/www/cgi-bin
+
 ```
 cd /var/www
 chown -R www-data:www-data cgi-bin
